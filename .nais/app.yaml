@@ -11,7 +11,7 @@ spec:
     path: internal/isAlive
     initialDelay: 0
     periodSeconds: 1
-    failureThreshold: 60
+    failureThreshold: 180
   liveness:
     path: internal/isAlive
     initialDelay: 0
